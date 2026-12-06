@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.usertoken.com.ico",
     "slug": "user-token",
     "status": "up",
-    "uptime": "69.19%",
+    "uptime": "69.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 221,
-    "timeDay": 329,
-    "timeWeek": 250,
-    "timeMonth": 203,
+    "timeDay": 312,
+    "timeWeek": 258,
+    "timeMonth": 210,
     "timeYear": 211,
     "dailyMinutesDown": {}
   },
@@ -29,12 +29,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 119,
-    "timeDay": 75,
-    "timeWeek": 77,
-    "timeMonth": 86,
+    "timeDay": 49,
+    "timeWeek": 75,
+    "timeMonth": 87,
     "timeYear": 108,
     "dailyMinutesDown": {
-      "2026-12-05": 342,
+      "2026-12-06": 325,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -397,8 +398,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -413,12 +413,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 100,
-    "timeDay": 82,
-    "timeWeek": 68,
+    "timeDay": 49,
+    "timeWeek": 70,
     "timeMonth": 63,
     "timeYear": 83,
     "dailyMinutesDown": {
-      "2026-12-05": 342,
+      "2026-12-06": 325,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -781,8 +782,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -796,11 +796,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 134,
-    "timeDay": 124,
-    "timeWeek": 134,
-    "timeMonth": 233,
-    "timeYear": 141,
+    "time": 133,
+    "timeDay": 102,
+    "timeWeek": 123,
+    "timeMonth": 234,
+    "timeYear": 140,
     "dailyMinutesDown": {}
   },
   {
@@ -815,9 +815,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 139,
-    "timeDay": 157,
-    "timeWeek": 138,
-    "timeMonth": 135,
+    "timeDay": 131,
+    "timeWeek": 135,
+    "timeMonth": 137,
     "timeYear": 132,
     "dailyMinutesDown": {
       "2026-04-13": 55
@@ -829,7 +829,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.pointlook.com.ico",
     "slug": "point-look",
     "status": "down",
-    "uptime": "8.81%",
+    "uptime": "8.80%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -840,7 +840,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 342,
+      "2026-12-06": 325,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -1203,8 +1204,7 @@
       "2025-12-10": 1440,
       "2025-12-09": 1440,
       "2025-12-08": 1440,
-      "2025-12-07": 1440,
-      "2025-12-06": 1440
+      "2025-12-07": 1440
     }
   },
   {
@@ -1213,16 +1213,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.bellbella.com.ico",
     "slug": "bell-bella",
     "status": "down",
-    "uptime": "21.60%",
+    "uptime": "21.59%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "77.97%",
+    "uptimeWeek": "63.85%",
     "uptimeMonth": "58.29%",
     "uptimeYear": "32.82%",
     "time": 336,
-    "timeDay": 297,
-    "timeWeek": 235,
-    "timeMonth": 174,
-    "timeYear": 311,
+    "timeDay": 202,
+    "timeWeek": 242,
+    "timeMonth": 178,
+    "timeYear": 310,
     "dailyMinutesDown": {
       "2025-12-13": 1130,
       "2025-12-12": 1440,
@@ -1231,7 +1231,6 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
       "2025-12-18": 1055,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
@@ -1501,7 +1500,8 @@
       "2026-08-28": 1440,
       "2026-08-27": 1440,
       "2026-08-26": 1440,
-      "2026-12-05": 342,
+      "2026-12-06": 325,
+      "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 439
     }
